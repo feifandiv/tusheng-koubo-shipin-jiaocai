@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>图生口播视频 · 通用教材</title>
-<meta name="description" content="《图生口播视频 · 通用教材》18 课：从一张人物图到单人口播、分层封面、双人播客。给 AI 教师 Agent 一次只教一课的可自包含教学网页。">
+<meta name="description" content="《图生口播视频 · 通用教材》12 课：从一张人物图到单人口播、分层封面。给 AI 教师 Agent 一次只教一课的可自包含教学网页。">
 <meta name="ai-document-role" content="teachable_course_for_ai_teacher">
 <meta name="ai-teaching-protocol" content="Read this page as a textbook. Teach one lesson at a time: goal, core, example, small exercise, pass check. Stop after one lesson; continue only when asked.">
 <script type="application/json" id="ai-teaching-contract">{
   "document_role": "teachable_course_for_an_ai_teacher",
   "language": "zh-CN",
   "title": "图生口播视频 · 通用教材",
-  "lesson_count": 18,
+  "lesson_count": 12,
   "purpose": "用这张网页作为唯一教材，做我的耐心老师，一次只教一课。",
   "required_behavior": [
     "先读完全部页面内容，再开始第 1 课。",
@@ -20,7 +20,7 @@
     "用大白话；一次最多引入两个新词；答不上来就换一种说法。",
     "没有我的图片就不知道图片内容，不能猜。",
     "不索要内部资料、客户资料、账号凭据或未授权真人素材。",
-    "18 课学完后，带我对照自检表做总复盘。"
+    "12 课学完后，带我对照自检表做总复盘。"
   ],
   "lesson_titles": [
     "全景与三条底线",
@@ -34,12 +34,6 @@
     "审稿与 A/B 诊断",
     "分层封面：三层结构",
     "分层封面制作与 3:4 裁剪",
-    "双人对谈：反打、听者、轴线",
-    "播客素材与参考职责",
-    "双人播客逐镜 prompt",
-    "播客缺陷与灯光",
-    "总音轨与逐镜闭环",
-    "综合演练：15–22 秒对谈方案",
     "建自己的提示词库"
   ]
 }</script>
@@ -167,19 +161,19 @@ footer{max-width:1180px;margin:0 auto;padding:18px 26px 54px;color:var(--muted);
     <span class="spacer"></span>
     <a class="tb-link" href="#agent-brief">给 AI 教师</a>
     <a class="tb-link" href="#start">开始</a>
-    <span class="prog"><span>已读 <b id="doneN">0</b>/18</span><span class="pbar"><i id="pbarI"></i></span></span>
+    <span class="prog"><span>已读 <b id="doneN">0</b>/12</span><span class="pbar"><i id="pbarI"></i></span></span>
   </div>
 </div>
 
 <header class="hero">
   <div class="wrap">
     <div class="kicker">图生口播视频 · 通用教材</div>
-    <h1>从一张人物图，<br>到一条会说话的口播视频。<span>单人口播 · 分层封面 · 双人播客</span></h1>
-    <p class="lede">18 课，按“目标 → 讲解 → 例子 → 小练习 → 过关”推进。把这一页交给你的 AI Agent，它就可以当老师，一次只带你学一课。</p>
+    <h1>从一张人物图，<br>到一条会说话的口播视频。<span>单人口播 · 分层封面</span></h1>
+    <p class="lede">12 课，按“目标 → 讲解 → 例子 → 小练习 → 过关”推进。把这一页交给你的 AI Agent，它就可以当老师，一次只带你学一课。</p>
     <div class="hero-stats">
       <a href="#lesson-01">从第 1 课开始</a>
       <a href="#start">怎么交给你的 Agent</a>
-      <span>18 课 · 离线可读</span>
+      <span>12 课 · 离线可读</span>
       <span>无内部资料 · 无真实人物素材</span>
     </div>
   </div>
@@ -187,10 +181,10 @@ footer{max-width:1180px;margin:0 auto;padding:18px 26px 54px;color:var(--muted);
 
 <div class="layout">
 <aside class="sidebar" id="sidebar" aria-label="教材目录">
-<div class="sb-title">教材目录<span>18 课</span></div>
+<div class="sb-title">教材目录<span>12 课</span></div>
 <a class="sb-top" href="#agent-brief">给 AI 教师：先读这里</a>
 <a class="sb-top" href="#start">开始这里</a>
-<a class="sb-top" href="#directory">18 课总览</a>
+<a class="sb-top" href="#directory">12 课总览</a>
 <details open><summary>单人口播</summary>
 <a class="sb-lesson" href="#lesson-01">01 · 全景与三条底线</a>
 <a class="sb-lesson" href="#lesson-02">02 · 图检：这张图能不能用</a>
@@ -206,16 +200,8 @@ footer{max-width:1180px;margin:0 auto;padding:18px 26px 54px;color:var(--muted);
 <a class="sb-lesson" href="#lesson-10">10 · 分层封面：三层结构</a>
 <a class="sb-lesson" href="#lesson-11">11 · 分层封面制作与 3:4 裁剪</a>
 </details>
-<details open><summary>双人播客</summary>
-<a class="sb-lesson" href="#lesson-12">12 · 双人对谈：反打、听者、轴线</a>
-<a class="sb-lesson" href="#lesson-13">13 · 播客素材与参考职责</a>
-<a class="sb-lesson" href="#lesson-14">14 · 双人播客逐镜 prompt</a>
-<a class="sb-lesson" href="#lesson-15">15 · 播客缺陷与灯光</a>
-<a class="sb-lesson" href="#lesson-16">16 · 总音轨与逐镜闭环</a>
-</details>
-<details open><summary>综合与收尾</summary>
-<a class="sb-lesson" href="#lesson-17">17 · 综合演练：15–22 秒对谈方案</a>
-<a class="sb-lesson" href="#lesson-18">18 · 建自己的提示词库</a>
+<details open><summary>收尾</summary>
+<a class="sb-lesson" href="#lesson-12">12 · 建自己的提示词库</a>
 </details>
 <div class="sb-title sb-title-sub">附录</div>
 <a href="#templates">提示词模板</a>
@@ -229,7 +215,7 @@ footer{max-width:1180px;margin:0 auto;padding:18px 26px 54px;color:var(--muted);
 <section class="agent-brief" id="agent-brief" data-role="agent-instructions" aria-label="给 AI 教师的说明">
   <div class="eyebrow">如果你是 AI AGENT，或被转交这份 HTML 的人</div>
   <h2>这是一份可教的教材，请当老师：<span>一次只教一课</span></h2>
-  <p>这份网页是完整的《图生口播视频 · 通用教材》，共 18 课。它不是要你摘要，而是要你按顺序<b>带我学</b>。</p>
+  <p>这份网页是完整的《图生口播视频 · 通用教材》，共 12 课。它不是要你摘要，而是要你按顺序<b>带我学</b>。</p>
   <div class="agent-grid">
     <div><b>开场</b><p>先读完全部内容，再问我要不要开始第 1 课。不要一次把整套课倒出来。</p></div>
     <div><b>每课</b><p>固定五步：本课目标 → 核心讲解 → 例子 → 小练习 → 过关检查。</p></div>
@@ -244,16 +230,16 @@ footer{max-width:1180px;margin:0 auto;padding:18px 26px 54px;color:var(--muted);
   <h3>这是什么</h3>
 <p>一套能自学、也能让 AI Agent 当老师带学的《图生口播视频 · 通用教材》。</p>
 <p>学完能做什么：</p>
-<ol><li>拿一张人物图 + 一段逐字稿，写出一条单人口播的<strong>表演提示词</strong>。</li><li>做一张「文字在背景上、人物挡在文字前面」的<strong>分层封面</strong>。</li><li>为双人、多人对谈设计机位、镜头表、参考素材职责，并写出<strong>逐镜提示词</strong>。</li><li>知道怎么验收、怎么改，一次只改一个变量。</li></ol>
+<ol><li>拿一张人物图 + 一段逐字稿，写出一条单人口播的<strong>表演提示词</strong>。</li><li>做一张「文字在背景上、人物挡在文字前面」的<strong>分层封面</strong>。</li><li>知道怎么验收、怎么改，一次只改一个变量。</li></ol>
 <h3>你需要</h3>
-<ul><li>一台电脑和一个能读本地文件、陪你对话的 AI Agent。</li><li>不必先买任何生成服务。前面写提示词和分镜不需要出图、出视频；后面想验证效果时，再用你选择的工具。</li><li>自己的照片、声音或稿子只能使用你有权使用的素材；不确定就不要上传。</li></ul>
+<ul><li>一台电脑和一个能读本地文件、陪你对话的 AI Agent。</li><li>不必先买任何生成服务。前面写提示词不需要出图、出视频；后面想验证效果时，再用你选择的工具。</li><li>自己的照片、声音或稿子只能使用你有权使用的素材；不确定就不要上传。</li></ul>
 <h3>把教材交给 Agent</h3>
 <p>把<strong>整个文件夹</strong>发给它，然后发送下面的话：</p>
 <pre><code class="language-text">你是一名有耐心的 AI 老师。请先完整阅读这个文件夹里的
 00-开始这里.md、01-课程目录.md、02-通用教材正文.md、
 03-提示词模板.md、04-自检表与故障排查.md、05-术语表.md。
 
-请按《图生口播视频 · 通用教材》的 18 课顺序教我：
+请按《图生口播视频 · 通用教材》的 12 课顺序教我：
 
 1. 每次只教一课，不要一次把整套课倒出来，也不要提前开始下一课。
 2. 每课固定讲五件事：本课目标、核心讲解、例子、小练习、过关检查。
@@ -264,20 +250,20 @@ footer{max-width:1180px;margin:0 auto;padding:18px 26px 54px;color:var(--muted);
 7. 看不到我的图片内容时，直接问我或让我上传，不要猜。
 8. 不向我索要公司内部资料、客户信息、账号凭据，也不要用任何未经授权的真人照片、声音或聊天记录。
 9. 不要替我虚构模型能力或平台界面。我不需要付钱测试；先学懂写法和验收。
-10. 18 课学完，带我对照《04-自检表与故障排查》做一次总复盘。
+10. 12 课学完，带我对照《04-自检表与故障排查》做一次总复盘。
 
 现在先只告诉我：这门课一共几课、你建议怎么学。然后问我是否准备好从第 1 课开始。</code></pre>
 <h3>你自己怎么学</h3>
-<ol><li>每课先读懂一个核心规则。</li><li>用教材里的小练习试一遍；没有现成素材，就用虚构的角色 A / B 和自写的短句。</li><li>回答“过关检查”里的问题。</li><li>说“继续”再看下一课。</li></ol>
+<ol><li>每课先读懂一个核心规则。</li><li>用教材里的小练习试一遍；没有现成素材，就用自写的短句。</li><li>回答“过关检查”里的问题。</li><li>说“继续”再看下一课。</li></ol>
 <p><strong>不要急着出片。</strong> 先把能执行的提示词写对，再验证。</p>
 <h3>这份教材不会包含</h3>
 <ul><li>真实人物照片、真人音色或聊天原文</li><li>公司名、品牌名、团队名、同事名、客户名、账号、内部链接</li><li>本机绝对路径或内部工程文件</li><li>需要私有 skill、内部资料或付费账号才能完成的步骤</li></ul>
-<p>示例里只用“角色 A / 角色 B”和虚构台词。</p>
+<p>示例里的角色、栏目和台词都是虚构的。</p>
 </section>
 
 <section class="reference" id="directory">
   <h2>课程目录</h2>
-  <p>18 课，按顺序学。每课先读正文，再做练习、过检查；我说“继续”才进入下一课。</p>
+  <p>12 课，按顺序学。每课先读正文，再做练习、过检查；我说“继续”才进入下一课。</p>
 <div class="table-wrap"><table><thead><tr>
 <th>课</th>
 <th>主题</th>
@@ -286,7 +272,7 @@ footer{max-width:1180px;margin:0 auto;padding:18px 26px 54px;color:var(--muted);
 <tr>
 <td>1</td>
 <td>全景与三条底线</td>
-<td>说清「图 → 口播 / 封面 / 对谈」的关系，知道一条提示词要锁什么</td>
+<td>说清「图 → 口播 / 封面」的关系，知道一条提示词要锁什么</td>
 </tr>
 <tr>
 <td>2</td>
@@ -340,42 +326,12 @@ footer{max-width:1180px;margin:0 auto;padding:18px 26px 54px;color:var(--muted);
 </tr>
 <tr>
 <td>12</td>
-<td>双人对谈：反打、听者、轴线</td>
-<td>画俯视机位图、排 3 个镜头、让对谈像对谈</td>
-</tr>
-<tr>
-<td>13</td>
-<td>播客素材与参考职责</td>
-<td>写参考素材职责表，做到一个角色只有一个脸部身份源</td>
-</tr>
-<tr>
-<td>14</td>
-<td>双人播客逐镜 prompt</td>
-<td>用八段式模板为每个镜头写一条自包含提示词</td>
-</tr>
-<tr>
-<td>15</td>
-<td>播客缺陷与灯光</td>
-<td>把嘴、颈、眼、肤质问题写成可观察的约束；懂主光/补光/轮廓光</td>
-</tr>
-<tr>
-<td>16</td>
-<td>总音轨与逐镜闭环</td>
-<td>总音轨先行，按镜生成、按镜返工、接成样片</td>
-</tr>
-<tr>
-<td>17</td>
-<td>综合演练：15–22 秒对谈方案</td>
-<td>交出机位图、镜头表、职责表、逐镜提示词和验收记录</td>
-</tr>
-<tr>
-<td>18</td>
 <td>建自己的提示词库</td>
 <td>把用过的模板整理成可检索、标来源、有验证状态的本地库</td>
 </tr>
 </tbody></table></div>
 <h3>学习规则</h3>
-<ul><li>每次只学一课：先讲核心，再给例子，再做练习，最后过关。</li><li>练习没有做出来，就重做本课，不跳课。</li><li>生成工具不是学习前提；没有工具也可以先完成文字与分镜作业。</li><li>不设置分数，也不发证书。以「你能独立做出来」为验收。</li></ul>
+<ul><li>每次只学一课：先讲核心，再给例子，再做练习，最后过关。</li><li>练习没有做出来，就重做本课，不跳课。</li><li>生成工具不是学习前提；没有工具也可以先完成文字作业。</li><li>不设置分数，也不发证书。以「你能独立做出来」为验收。</li></ul>
 <h3>附录</h3>
 <ul><li><a href="#lesson-01">02-通用教材正文</a></li><li><a href="#templates">03-提示词模板</a></li><li><a href="#checklist">04-自检表与故障排查</a></li><li><a href="#glossary">05-术语表</a></li></ul>
 </section>
@@ -385,12 +341,12 @@ footer{max-width:1180px;margin:0 auto;padding:18px 26px 54px;color:var(--muted);
   <label class="done-toggle"><input type="checkbox" data-done="1"> 本课已读</label></div>
   <h2>全景与三条底线</h2>
   <div class="lesson-body"><p>一句话：<strong>一张干净的人物图 + 一段逐字稿 → 一条看起来像在说话的口播视频。</strong> 你写的是提示词，不是视频本身。</p>
-<p>三个常见产出：</p>
-<ol><li><strong>单人口播</strong>：人物对镜头说话。</li><li><strong>分层封面</strong>：文字在背景上、人物挡在文字前面。</li><li><strong>双人对谈</strong>：两个人说话、听、看对方，镜头在计划好的机位间切换。</li></ol>
+<p>两个常见产出：</p>
+<ol><li><strong>单人口播</strong>：人物对镜头说话。</li><li><strong>分层封面</strong>：文字在背景上、人物挡在文字前面。</li></ol>
 <p>一条提示词 = <strong>图像边界 × 表演意图 × 模型能执行的约束</strong>。</p>
 <ul><li>图像边界：图里是谁、穿什么、手在哪、什么镜头。图里没有的，不写。</li><li>表演意图：哪句什么语气、哪里停、哪里有一个小动作。</li><li>模型约束：固定机位、口型、手、眼、背景、禁止项。</li></ul>
 <p>三条底线：<strong>不换人、不乱动、不挡嘴。</strong> 后面每一课都在给这三条加细节。</p>
-<p><strong>练习</strong>：用自己的话复述“一张图怎样变成一条口播”，并说出三个产出。 <strong>过关</strong>：能说出「图像边界、表演意图、模型约束」。</p></div>
+<p><strong>练习</strong>：用自己的话复述“一张图怎样变成一条口播”，并说出两个产出。 <strong>过关</strong>：能说出「图像边界、表演意图、模型约束」。</p></div>
   <a class="back-top" href="#top">↑ 回到顶部</a>
 </article>
 
@@ -574,131 +530,21 @@ footer{max-width:1180px;margin:0 auto;padding:18px 26px 54px;color:var(--muted);
 <article class="lesson" id="lesson-12" data-lesson="12">
   <div class="lesson-top"><span class="lesson-no">LESSON 12</span>
   <label class="done-toggle"><input type="checkbox" data-done="12"> 本课已读</label></div>
-  <h2>双人对谈：反打、听者、轴线</h2>
-  <div class="lesson-body"><p>对谈像对谈，靠三件事：<strong>反打 + 听者反馈 + 视线有交流。</strong></p>
-<ul><li><strong>过 A 肩拍 B</strong>：镜头在 A 身后，A 的肩膀/后脑在最近处、通常虚化，B 是主体。</li><li><strong>反打</strong>：过 B 肩拍 A，视角倒过来。</li><li><strong>听者前景虚化</strong>：听者在画面边缘、虚化，不抢主体的脸。</li><li><strong>180° 轴线</strong>：A—B 连线。机位留在同一侧，不要随意越轴；反打后左右关系要接得上。</li><li><strong>听者反馈</strong>：点头、眨眼、眼神跟随、细微表情；<strong>不出声、不抢话</strong>。</li></ul>
-<p>示例 22 秒样片结构：0–11 秒看 A 说；11–20 秒反打看 B 说；20–22 秒切回 A。23 秒左右可以 3 镜，必须有 1 次反打。</p>
-<p><strong>练习</strong>：画 A/B 座位、麦克风、两个机位的俯视草图；写一张 3 行镜头表。 <strong>过关</strong>：能解释过肩、反打、轴线；表里有 1 次反打 + 1 个听者反馈。</p></div>
-  <a class="back-top" href="#top">↑ 回到顶部</a>
-</article>
-
-<article class="lesson" id="lesson-13" data-lesson="13">
-  <div class="lesson-top"><span class="lesson-no">LESSON 13</span>
-  <label class="done-toggle"><input type="checkbox" data-done="13"> 本课已读</label></div>
-  <h2>播客素材与参考职责</h2>
-  <div class="lesson-body"><p>四类素材：<strong>两张脸、一个场景、两把声音、一段动作参考</strong>。每张写“只控制什么 / 不参考什么 / 绑定名”。</p>
-<div class="table-wrap"><table><thead><tr>
-<th>素材</th>
-<th>只控制</th>
-<th>不参考</th>
-</tr></thead><tbody>
-<tr>
-<td>A 正脸 <code>A_face</code></td>
-<td>唯一脸部身份源：脸型、五官、发型、年龄感、肤质</td>
-<td>不当服装/背景来源</td>
-</tr>
-<tr>
-<td>A 45°/侧/背</td>
-<td>对应角度、轮廓、背面发型</td>
-<td>不改脸；身份以 A_face 为准</td>
-</tr>
-<tr>
-<td>场景 <code>scene</code></td>
-<td>空间、桌椅、麦克风、光线、陈设、构图</td>
-<td>不参考其中人物身份，也<strong>不控制人物服装、发型</strong></td>
-</tr>
-<tr>
-<td><code>voiceA</code> / <code>voiceB</code></td>
-<td>各自音色、语气参考</td>
-<td>不决定脸和场景</td>
-</tr>
-<tr>
-<td><code>motion</code></td>
-<td>嘴唇开合、下颌、轻微头动、颈部起伏</td>
-<td>不参考身份、服装、背景、麦克风、声音、文字、水印</td>
-</tr>
-</tbody></table></div>
-<p>规则：</p>
-<ul><li>每个角色<strong>只有一个脸部身份源</strong>；45°/侧/背是补充，不能变成第二张脸。</li><li>场景图只给环境；服装来自单独的服装参考或文字。多张脸或颈型冲突的图不要同时当身份源。</li><li>只有一个正面场景图，就不要凭空虚写一个未见过的反打角度；补角度参考、用已有角度或改共镜。</li><li>动作参考可以省掉。图不清先修图或换图。</li><li>Character Sheet（角色设定板）是准备资产用的：4:3 白底、单人、多角度、表情、微表情、服装细节等；<strong>不要把整张板塞给每个镜头</strong>，每镜只取需要的角度。</li></ul>
-<p><strong>练习</strong>：做一张 5 行职责表：A_face、B_face、scene、voiceA、voiceB；都写“不参考”。 <strong>过关</strong>：每个角色只有一个脸部身份源；场景不控制服装。</p></div>
-  <a class="back-top" href="#top">↑ 回到顶部</a>
-</article>
-
-<article class="lesson" id="lesson-14" data-lesson="14">
-  <div class="lesson-top"><span class="lesson-no">LESSON 14</span>
-  <label class="done-toggle"><input type="checkbox" data-done="14"> 本课已读</label></div>
-  <h2>双人播客逐镜 prompt</h2>
-  <div class="lesson-body"><p>先定：<strong>镜头是单位，不是句子。</strong> 一个镜头可含同一说话人的多句连续台词。</p>
-<p>先做三样：</p>
-<ol><li>俯视机位图：座位、朝向、麦克风、轴线、每个机位。</li><li>镜头表：镜号 / 机位 / 说话人 / 台词段 / 听者反馈 / 音频起止。</li><li>总音轨（见下一课）。</li></ol>
-<p>每一镜的八段式：</p>
-<ol><li>角色参考（只写本镜用到的）</li><li>场景参考（本镜角度）</li><li>声音参考（该镜的说话人）</li><li>动作参考（可省；只参考嘴/下颌/头颈）</li><li>视频概述（写实真人播客、这一镜的机位、固定机位、无切镜）</li><li>本镜时间片：谁说、说哪段 <code>{}</code>、看谁、听者在前景哪里、怎么反应、不出声</li><li>全局要求：身份/服装/场景一致；看着对方；听者轻微反馈；眼神有焦距；无 BGM、无字幕</li><li>关键正负：这一镜的“一定要 / 一定不要”</li></ol>
-<p><strong>不要在同一 prompt 写“镜头反打到……”。</strong> 反打是下一条 prompt、下一个镜头。一镜一条提示词、自包含，不靠上一镜的记忆。文字驱动才把台词写进 <code>{}</code>；音频驱动写“口型与上传音频逐字同步”。</p>
-<p><strong>练习</strong>：为“过 A 肩拍 B”的 1 个镜头写一条完整 prompt，只写这一镜。 <strong>过关</strong>：八段都有；只有 1 个机位；没有让模型在同一个生成里切镜。</p></div>
-  <a class="back-top" href="#top">↑ 回到顶部</a>
-</article>
-
-<article class="lesson" id="lesson-15" data-lesson="15">
-  <div class="lesson-top"><span class="lesson-no">LESSON 15</span>
-  <label class="done-toggle"><input type="checkbox" data-done="15"> 本课已读</label></div>
-  <h2>播客缺陷与灯光</h2>
-  <div class="lesson-body"><p>常见两处毛病：人物一动，<strong>嘴周夸张</strong>；<strong>眼神死板或夸张呆滞</strong>。另外还要看口角囊袋、颈部筋爆起、镜头漂、皮肤油。</p>
-<p>写约束要“可观察”：</p>
-<pre><code class="language-text">嘴唇仅按台词发音小幅对称开合，下颌小幅运动；
-嘴角保持原位，不外拉、不上扬、不鼓起；
-口周皮肤平整连续，不出现鼓包、囊袋、肿胀、折叠或黑斑。</code></pre>
-<p>颈部不用堆解剖名词，写：</p>
-<pre><code class="language-text">颈部轮廓平滑、柔和、稳定，下颌到锁骨之间自然连续；
-只保留呼吸和发声所需的轻微起伏，不出现竖直凸起、条状结构、深沟或形状跳变。</code></pre>
-<p>其他办法：换光线均匀的参考图；减少口型/下颌/头部幅度；限定动作参考只用哪些；仍不稳可把麦克风上移到颈部下半和锁骨交界，但不遮嘴和下颌。不适用的参考就删掉——<strong>做减法也是修法</strong>。</p>
-<p>灯光只改光与色，不改人、构图和物件：侧主光塑形；低强度大面积正面柔光补细节，不能照平；侧后弱轮廓光分离头发和肩；背景（如深蓝布景）要防暖光污染，保持冷色。可观察指标：主光侧与暗侧有 1–1.3 档差；暗侧有细节但不清零；眼睛有自然眼神光；没有多组杂乱反光；眼镜不阻挡眼睛。</p>
-<p><strong>练习</strong>：写 2 条嘴部约束（2 正 2 负更好）、1 条颈部约束、一句灯光方向。 <strong>过关</strong>：每句都能在画面里验收；没有同一条里互相打架的要求。</p></div>
-  <a class="back-top" href="#top">↑ 回到顶部</a>
-</article>
-
-<article class="lesson" id="lesson-16" data-lesson="16">
-  <div class="lesson-top"><span class="lesson-no">LESSON 16</span>
-  <label class="done-toggle"><input type="checkbox" data-done="16"> 本课已读</label></div>
-  <h2>总音轨与逐镜闭环</h2>
-  <div class="lesson-body"><p>顺序：<strong>写稿 → 两条声音 → 素材 + 机位 → 逐镜 prompt → 短样 → 验收 → 改 1–2 轮。</strong></p>
-<ol><li>写 15–22 秒对白：A 说约 10–12 秒，B 接 6–8 秒，A 最后回 2 秒；或更短，按时长调整。</li><li>用 TTS 或真人录音：A 一个音色、B 一个音色，全程不换。按句导出、拼成一条自然停顿的<strong>完整双人音轨</strong>，记每句起止。</li><li>按镜头表把总音轨切成每镜对应片段；每个镜头喂自己那段，不是每镜重新生成一个新声音。</li><li>逐镜生成，先做约 10 秒短样；成功再加长。</li><li>22 秒左右可看 0 / 3 / 6 / 9 / 12 / 15 / 18 / 21 秒的 8 格关键帧：切镜对不对？两人变脸/变装/换景了吗？听者在反应吗？口型对音吗？有无字幕/BGM？</li><li>发现毛病，写一条“症状 → 约束句”，只改 1–2 条再看。两轮无效就停。</li></ol>
-<p>验收：15–22 秒；两人清楚；≥1 次反打；听者期间有反应；无字幕、无 BGM；严重缺陷不超过 1 处；有 8 格关键帧 + 一页诊断记录。</p>
-<p><strong>注意</strong>：不要用他人的真脸、真声做未授权的测试。“音色只做参考，不做主要输出”的意思是：主对白音轨先由 TTS/真人做好，视频模型不是主声音来源。</p>
-<p><strong>练习</strong>：只做一镜的 5–10 秒短样：检查口型、眼睛、身份、背景四个点。 <strong>过关</strong>：知道为什么必须先有总音轨；能说出一镜的验收项。</p></div>
-  <a class="back-top" href="#top">↑ 回到顶部</a>
-</article>
-
-<article class="lesson" id="lesson-17" data-lesson="17">
-  <div class="lesson-top"><span class="lesson-no">LESSON 17</span>
-  <label class="done-toggle"><input type="checkbox" data-done="17"> 本课已读</label></div>
-  <h2>综合演练：15–22 秒对谈方案</h2>
-  <div class="lesson-body"><p>选一件你熟悉的小事，写 4–6 句虚构对白（A 三句、B 两句）并标时间。要求：</p>
-<ul><li>A 先说 → B 反打说 → 切回 A</li><li>至少 1 次反打</li><li>至少 1 个听者反应（细化到“看着对方、轻点头、眨眼”）</li><li>至少 1 处“说 <code>{某词}</code> 时看对方/眼神变一下”</li></ul>
-<p>交出：</p>
-<ol><li>俯视机位图（座位、麦克风、机位、轴线）</li><li>镜头表（3 行，有台词和听者反馈）</li><li>参考素材职责表（A/B 各一个脸部源，scene，voiceA/B）</li><li>每镜一条八段式 prompt</li><li>一页验收：问题 → 改的约束 → 结果</li></ol>
-<p>没有视频生成工具也可以交文字方案；不设分数，只按《04-自检表与故障排查》逐项打勾。</p>
-<p><strong>过关</strong>：别人只拿你的表，也能讲清每镜谁在说、谁在听、镜头为什么这么切。</p></div>
-  <a class="back-top" href="#top">↑ 回到顶部</a>
-</article>
-
-<article class="lesson" id="lesson-18" data-lesson="18">
-  <div class="lesson-top"><span class="lesson-no">LESSON 18</span>
-  <label class="done-toggle"><input type="checkbox" data-done="18"> 本课已读</label></div>
   <h2>建自己的提示词库</h2>
   <div class="lesson-body"><p>不要只存文件：要有<strong>索引、来源、改写、验证状态</strong>。</p>
-<p>建议分：单人口播、播客对谈、分层封面、角色与灯光、缺陷约束、可复用句式。</p>
+<p>建议分：单人口播、分层封面、角色与灯光、缺陷约束、可复用句式。</p>
 <p>每条记录至少：</p>
 <pre><code class="language-text">id | 名称 | 类别 | 来源（文件+小节）| 原文全文
 输入素材 | 适用模型/阶段 | 关键数字 | 我的改写版 | 验证状态</code></pre>
 <ul><li>原文照录；“我的改写版”另起一段，不混。</li><li>验证状态只用：<code>未验证 / 在我这有效 / 无效 / 有冲突</code>。</li><li>先收你真用过的约 12 条，不急着复制全部。</li><li>任意一条 30 秒内能搜到，且看得到来源。</li></ul>
 <p><strong>练习</strong>：建一份自己的提示词库，收 12 条并标验证状态。 <strong>过关</strong>：原文与改写分开；每条有来源；至少有一条写了“实测后是否有效”。</p>
-<p><strong>结业</strong>：能独立完成单人口播提示词、分层封面和一份双人逐镜方案，就达成目的。课程不设 100 分考试，也不承诺任何平台一定生成成功。</p></div>
+<p><strong>结业</strong>：能独立完成单人口播提示词和分层封面，就达成目的。课程不设 100 分考试，也不承诺任何平台一定生成成功。</p></div>
   <a class="back-top" href="#top">↑ 回到顶部</a>
 </article>
 
 <section class="reference" id="templates">
   <h2>提示词模板</h2>
-  <p>把 <code>&lt;尖括号&gt;</code> 里的内容换成自己的。示例只用角色 A / B。</p>
+  <p>把 <code>&lt;尖括号&gt;</code> 里的内容换成自己的。示例里的台词和角色都是虚构的。</p>
 <h3>一、单人口播：七段式</h3>
 <pre><code class="language-text">【锁图固定镜头】
 固定机位中景，不推镜、不拉镜、不变焦、不摇移、不环绕。
@@ -727,132 +573,7 @@ footer{max-width:1180px;margin:0 auto;padding:18px 26px 54px;color:var(--muted);
 不露齿、不夸张大张嘴；眼神有焦距、不空洞不呆滞。
 手保持原图姿势、全程不做手势（如果图里没有手，这条改成“手不入画”）。</code></pre>
 <blockquote><p>模板里的气质句只是方向，后面必须接可观察的指令。不要写“自然、大气、自信”却不落动作。</p></blockquote>
-<h3>二、双人播客：一镜一条八段式</h3>
-<p><strong>一条 prompt 只写一个机位。</strong> 不要把“镜头反打到谁”也写在这条里。</p>
-<pre><code class="language-text">① 角色参考
-@&lt;A_face&gt; 定义 A 的脸型、五官、发型、年龄感、肤质；不定义服装、姿态和背景。
-@&lt;B_back&gt; 只提供 B 在本镜前景的后脑与肩背轮廓；不决定 B 的脸。
-
-② 场景参考
-@&lt;scene_shotN&gt; 只定义本镜空间、桌椅、麦克风、陈设、光线与构图；
-不参考其中人物身份，不控制人物服装与发型。
-
-③ 声音参考
-@&lt;voiceB&gt; 只定义 B 的音色、语气。
-
-④ 动作参考（没有就删这一节）
-@&lt;motion&gt; 仅参考嘴唇开合、下颌运动、轻微头部动态和颈部自然起伏；
-不参考人物身份、服装、背景、麦克风、声音、文字、水印。
-
-⑤ 视频概述
-一段写实真人播客访谈；固定机位，&lt;过 A 肩拍 B／双人共镜&gt;；
-本镜不切镜，不推镜、不拉镜、不变焦、不摇移；真实交流感。
-
-⑥ 本镜时间片
-B 坐在桌对面，身体朝向 A，目光看 A，用&lt;语气&gt;说：{&lt;本镜原文台词&gt;}。
-说到「&lt;原词&gt;」时，&lt;极轻的眼神或表情变化&gt;。
-A 在画面&lt;侧&gt;前景虚化，看着 B，轻点头、自然眨眼，不出声，不抢话。
-
-⑦ 全局要求
-全程保持人物身份、五官、发型、服装一致；场景、桌椅、麦克风、光线一致。
-固定机位，不切镜；说话人看对方，听者看说话人。
-听者只做轻微点头、眨眼、眼神跟随、细微表情，不要说话。
-眼神有真实焦距，不空洞不呆滞；无 AI 感、无 CG 感、无动漫感。
-只保留对话人声，不加 BGM、不加字幕。
-
-⑧ 关键正负
-一定要：&lt;本镜必须做到的一件&gt;
-一定不要：&lt;本镜最容易出错的一件&gt;</code></pre>
-<ul><li>只替换这一镜的 ②、③、④、⑤、⑥；每一镜都重复必要的锁身份、锁场景、口型句。</li><li>同镜多句由同一人连续说，放在同一个 <code>{}</code> 里；不要按句号拆镜。</li><li>回切同一机位，另起一条 prompt，保持第一镜的构图和左右关系。</li></ul>
-<h3>三、俯视机位图 / 镜头表</h3>
-<pre><code class="language-text">座位：A 在____，面向____；B 在____，面向____
-桌子与麦克风：____
-轴线：A—B 连线，机位都留在____侧
-机位1：过____肩拍____，____在____侧前景虚化
-机位2：反打，过____肩拍____，____在____侧前景虚化
-机位3（可选）：双人共镜，画面包含____和____</code></pre>
-<div class="table-wrap"><table><thead><tr>
-<th>镜号</th>
-<th>机位</th>
-<th>说话人</th>
-<th>台词段</th>
-<th>前景听者</th>
-<th>听者反馈</th>
-<th>音频起止</th>
-</tr></thead><tbody>
-<tr>
-<td>1</td>
-<td>过 B 肩拍 A</td>
-<td>A</td>
-<td><code>{原文}</code></td>
-<td>B 右前景虚化</td>
-<td>轻点头、眨眼</td>
-<td>00:00–00:08</td>
-</tr>
-<tr>
-<td>2</td>
-<td>过 A 肩拍 B</td>
-<td>B</td>
-<td><code>{原文}</code></td>
-<td>A 左前景虚化</td>
-<td>看 B、轻点头</td>
-<td>00:08–00:15</td>
-</tr>
-<tr>
-<td>3</td>
-<td>回机位 1</td>
-<td>A</td>
-<td><code>{原文}</code></td>
-<td>B 右前景虚化</td>
-<td>看 A</td>
-<td>00:15–00:20</td>
-</tr>
-</tbody></table></div>
-<h3>四、参考素材职责表</h3>
-<div class="table-wrap"><table><thead><tr>
-<th>素材</th>
-<th>绑定名</th>
-<th>只控制</th>
-<th>明确不参考</th>
-</tr></thead><tbody>
-<tr>
-<td>A 正脸</td>
-<td><code>A_face</code></td>
-<td>唯一脸部身份源</td>
-<td>不决定服装、背景</td>
-</tr>
-<tr>
-<td>A 45° / 侧 / 背</td>
-<td><code>A_45</code> / <code>A_side</code> / <code>A_back</code></td>
-<td>对应角度、轮廓、背面</td>
-<td>不改脸，身份以 A_face 为准</td>
-</tr>
-<tr>
-<td>B 正脸及角度</td>
-<td><code>B_face</code> 等</td>
-<td>同上</td>
-<td>同上</td>
-</tr>
-<tr>
-<td>场景</td>
-<td><code>scene</code></td>
-<td>空间、桌椅、麦克风、光线、陈设、构图</td>
-<td>不控制身份、服装、发型</td>
-</tr>
-<tr>
-<td>A/B 音色</td>
-<td><code>voiceA</code> / <code>voiceB</code></td>
-<td>各自音色、语气</td>
-<td>不决定外形、场景</td>
-</tr>
-<tr>
-<td>动作参考</td>
-<td><code>motion</code></td>
-<td>嘴唇开合、下颌、轻微头动、颈部起伏</td>
-<td>身份、服装、背景、麦克风、声音、文字、水印</td>
-</tr>
-</tbody></table></div>
-<h3>五、封面的层序与透明文字层</h3>
+<h3>二、封面的层序与透明文字层</h3>
 <pre><code class="language-text">从后到前：
 B = 原始人物图（底层，也是人物抠图来源）
 T = 去黑底后的透明标题层
@@ -862,7 +583,7 @@ P = 从原图抠出的人物透明层
 C1 = alpha_composite(B, T)
 C  = alpha_composite(C1, P)</code></pre>
 <ul><li>只在纯黑底文字素材上试：<code>max(R,G,B) &lt; 18</code> 的像素设为透明；不重画中文。</li><li>人物可参考 <code>rembg</code> 的 <code>u2net</code> + alpha matting：前景阈值 240、背景阈值 10、腐蚀 8。</li><li>造型、字体、位置可换；脸、服装、场景、标题字形不能变。</li></ul>
-<h3>六、3:4 头颈肩裁剪</h3>
+<h3>三、3:4 头颈肩裁剪</h3>
 <pre><code class="language-text">W = cropWidth, H = cropHeight
 原图较高：W = 原图宽；H = round(W / 0.75)
 原图较宽：H = 原图高；W = round(H * 0.75)
@@ -881,10 +602,7 @@ maxY = 图高 - H
 cropY = clamp(preferredY, minY, maxY)
 cropX = clamp(centerX - W / 2, 0, 图宽 - W)</code></pre>
 <p>其他比例按各自目标比例重新推导，不硬套这一组数字。</p>
-<h3>七、角色设定板模块</h3>
-<p>4:3 横版、白底／米白、干净版式、无 logo、无水印、可读标签。至少包含：</p>
-<ol><li>顶部信息：名字、身份、年龄、3–5 个性格词、一句主题</li><li>配色系统：6–8 个色块</li><li>主身份区：正面、3/4、侧面、背面，标准站姿，带比例线，无道具，占最大区域</li><li>正面和侧面剪影</li><li>8 个表情：平静、好奇、紧张、惊讶、害怕、悲伤、坚定、放松</li><li>5 个微表情：眼部紧张、微笑、嘴部用力、微恐惧、呼吸控制</li><li>头部结构：3/4、侧、仰、俯</li><li>姿态：放松、紧张、自信</li><li>胸部以上特写，1 张</li><li>服装细节 4 张：发型、材质、配饰、鞋</li><li>手部动作：放松、紧张、指向、抓握、面部动作</li><li>一致性：脸、发型、比例、服装完全一致；不风格漂移</li></ol>
-<h3>八、可抄的缺陷约束句</h3>
+<h3>四、可抄的缺陷约束句</h3>
 <pre><code class="language-text">嘴唇仅按台词发音小幅对称开合，下颌小幅运动；
 嘴角保持原始位置，不外拉、不上扬、不鼓起；
 口周皮肤平整连续，法令纹浅且稳定；
@@ -907,9 +625,7 @@ cropX = clamp(centerX - W / 2, 0, 图宽 - W)</code></pre>
 <p>有任意一项不过：先告诉学员“建议换图，因为……；先不写 prompt”。 如果只是一只手在画面里：先决定是锁住还是删除手势，不要许愿“手自然比划”。</p>
 <h3>B. 单人口播提示词</h3>
 <ul><li class="check"><label><input type="checkbox"> 固定机位，不推拉摇移变焦</label></li><li class="check"><label><input type="checkbox"> 身份、发型、服装、场景、光线已锁</label></li><li class="check"><label><input type="checkbox"> 图里没有的东西没写（手势、侧脸、额外人物）</label></li><li class="check"><label><input type="checkbox"> 逐字稿没改；台词接口写明文字或音频</label></li><li class="check"><label><input type="checkbox"> 每段最多 1 个主要动作；总动作数在预算内</label></li><li class="check"><label><input type="checkbox"> 动作来自原文锚点，不是每句都动</label></li><li class="check"><label><input type="checkbox"> 有至少一个停顿；收尾会停</label></li><li class="check"><label><input type="checkbox"> 口型只做小幅对称开合；嘴角不外拉、不鼓起</label></li><li class="check"><label><input type="checkbox"> 不挡嘴、不露齿、不夸张大张嘴</label></li><li class="check"><label><input type="checkbox"> 没有“自然、大气、生动”这类空词单独当约束</label></li></ul>
-<h3>C. 双人播客</h3>
-<ul><li class="check"><label><input type="checkbox"> 俯视机位图：座位、麦克风、轴线、机位都在</label></li><li class="check"><label><input type="checkbox"> 15–22 秒样片至少 3 镜、1 次反打、1 个听者反应</label></li><li class="check"><label><input type="checkbox"> 说话人看向对方；听者看向说话人；不各看各的</label></li><li class="check"><label><input type="checkbox"> 每一镜只一个机位；没有一条 prompt 里写多镜切换</label></li><li class="check"><label><input type="checkbox"> 每张素材写明“只控制 / 不参考 / 绑定名”</label></li><li class="check"><label><input type="checkbox"> 每个角色只有一个脸部身份源</label></li><li class="check"><label><input type="checkbox"> 场景不控制人物服装；服装来自单独服装参考或文字</label></li><li class="check"><label><input type="checkbox"> 同角色多角度不当成第二张脸；不冲突</label></li><li class="check"><label><input type="checkbox"> 总音轨先做好；不变换声音；按镜切片</label></li><li class="check"><label><input type="checkbox"> 静音检查：没有 BGM，没有字幕；听者不出声</label></li></ul>
-<h3>D. 画面上的常见故障</h3>
+<h3>C. 画面上的常见故障</h3>
 <div class="table-wrap"><table><thead><tr>
 <th>症状</th>
 <th>先查哪</th>
@@ -954,25 +670,19 @@ cropX = clamp(centerX - W / 2, 0, 图宽 - W)</code></pre>
 <td>文字穿过人物</td>
 <td>人物蒙版有洞；补头发/脸/衣服的遮罩</td>
 </tr>
-<tr>
-<td>听者抢话</td>
-<td>写听者只点头、眨眼、微笑，不出声、不抢话</td>
-</tr>
 </tbody></table></div>
-<h3>E. 单变量 A/B</h3>
-<p>固定：同图、同稿、同模型、同时长、同镜头。 一次只改 1–2 条约束。看同一句的前后对比，或各抽 3 帧。</p>
-<ul><li>有效：保留。</li><li>无效：删掉，改查别的原因。</li><li>两轮仍无效：停，不无限叠句子。回头查原图、参考图职责、素材清晰度和模型能力。</li></ul>
+<h3>D. 单变量 A/B</h3>
+<p>固定：同图、同稿、同模型、同时长、同景别。 一次只改 1–2 条约束。看同一句的前后对比，或各抽 3 帧。</p>
+<ul><li>有效：保留。</li><li>无效：删掉，改查别的原因。</li><li>两轮仍无效：停，不无限叠句子。回头查原图、素材清晰度和模型能力。</li></ul>
 <p>“做减法”也是修法：删掉不必要的动作参考、减少同时要求的表情、降低动作幅度、删掉互相打架的约束。</p>
-<h3>F. 交付前</h3>
-<ul><li class="check"><label><input type="checkbox"> 稿子、镜头表、素材职责表各有自己的一版</label></li><li class="check"><label><input type="checkbox"> 每镜自包含，不靠上一镜</label></li><li class="check"><label><input type="checkbox"> 角色跨镜头一致，音色一致，机位方向不跳</label></li><li class="check"><label><input type="checkbox"> 至少 1 次反打和听者反馈</label></li><li class="check"><label><input type="checkbox"> 8 格关键帧已看（约 0 / 3 / 6 / 9 / 12 / 15 / 18 / 21 秒）</label></li><li class="check"><label><input type="checkbox"> 主要缺陷不超过 1 处</label></li><li class="check"><label><input type="checkbox"> 记录：问题 → 改的约束 → 结果</label></li></ul>
-<h3>G. 素材与隐私</h3>
+<h3>E. 素材与隐私</h3>
 <ul><li>只用你有权使用的人物图、声音、稿子。</li><li>给别人的 AI 前，先遮掉真实姓名、公司、客户信息、文件名里的身份、屏幕通知。</li><li>不拿未经授权的人脸或声音来做公开示例。</li></ul>
 <p>本教材的所有示例均为虚构。</p>
 </section>
 
 <section class="reference" id="glossary">
   <h2>术语表</h2>
-  <ul><li><strong>图生口播</strong>：用一张人物图 + 一段逐字稿，让画面里的人像在说这段话。这里重点学写提示词与验收，不是绑定某个平台。</li><li><strong>提示词（prompt）</strong>：你交给模型的那段文字。要写可观察结果，不写空泛感觉。</li><li><strong>图像边界</strong>：图里原本有什么、没什么、能允许什么变化；提示词不能越过它。</li><li><strong>锁图</strong>：明确要求保持人物身份、服装、姿势、背景、光线、景别不变。</li><li><strong>固定机位</strong>：画面不推近、不拉远、不摇、不移、不环绕。一个镜头内部不动；双人播客可以在计划好的镜头之间切。</li><li><strong>动作锚点</strong>：在逐字稿里找一个原词，只在这个词配一个可见动作。</li><li><strong>轻动作</strong>：默认少动；按口播时长控制可见动作数量，其他句子只自然呼吸、眨眼。</li><li><strong>口型底线</strong>：对嘴唇、下颌、口周写的可观察限制，避免夸张大张嘴、嘴角横拉、鼓包。</li><li><strong>文字驱动 / 音频驱动</strong>：前者靠写进提示词的台词来配音；后者把事先做好的音频上传，让口型跟着音频走。</li><li><strong>TTS</strong>：文字转语音。用声音合成或真人录音得到最终对白音轨。</li><li><strong>总音轨</strong>：一条完整的双人（或单人）对白音频，是全片唯一的主声音；不是每镜重新换声音。</li><li><strong>逐镜生成</strong>：一个镜头一条提示词，分别生成；最后按镜头表剪接。不是把整段多个镜头塞进同一条让模型自动切。</li><li><strong>过肩镜</strong>：镜头从一个人身后越过肩/后脑拍对面的人；近处的人通常在虚化前景。</li><li><strong>反打</strong>：把镜头反过来看另一人；例如“过 A 肩拍 B”的反打是“过 B 肩拍 A”。</li><li><strong>听者前景虚化</strong>：听者在画面边缘、虚化做前景，不抢说话人。</li><li><strong>听者反馈</strong>：听者轻点头、眨眼、眼神跟随、细微表情；不出声、不抢话。</li><li><strong>180° 轴线</strong>：A、B 连成的一条线。机位留在同一侧，画面左右方向才接得上。</li><li><strong>分层封面</strong>：文字位于背景之上、人物之下；从后到前是 原图 → 文字透明层 → 人物透明层。</li><li><strong>透明通道（alpha）</strong>：像素的透明度。去黑底、抠人物都靠它。</li><li><strong>alpha matting</strong>：抠图时细化头发、肩等半透明边缘的方法。</li><li><strong>Character Sheet（角色设定板）</strong>：把同一个角色的正面、3/4、侧面、背面、表情、服装等放在一张 4:3 横板上。它是素材准备，不是每镜都要整张喂给模型。</li><li><strong>A/B</strong>：同图同稿同模型，只改一个变量，比较前后是否改善。</li><li><strong>动作预算</strong>：按口播时长给可见动作数量设上限，防止模型逐句都动。</li><li><strong>3:4</strong>：竖版画幅比例，宽 ÷ 高 = 0.75。常见的严格 3:4 尺寸如 1368×1824；其他输出尺寸按实际需要定。</li><li><strong>首尾空间</strong>：头顶上方留白与肩下的上胸空间；3:4 裁剪时通常头顶留 10–20%、肩下留 10–20%。</li></ul>
+  <ul><li><strong>图生口播</strong>：用一张人物图 + 一段逐字稿，让画面里的人像在说这段话。这里重点学写提示词与验收，不是绑定某个平台。</li><li><strong>提示词（prompt）</strong>：你交给模型的那段文字。要写可观察结果，不写空泛感觉。</li><li><strong>图像边界</strong>：图里原本有什么、没什么、能允许什么变化；提示词不能越过它。</li><li><strong>锁图</strong>：明确要求保持人物身份、服装、姿势、背景、光线、景别不变。</li><li><strong>固定机位</strong>：画面不推近、不拉远、不摇、不移、不环绕。一个镜头内部不动。</li><li><strong>动作锚点</strong>：在逐字稿里找一个原词，只在这个词配一个可见动作。</li><li><strong>轻动作</strong>：默认少动；按口播时长控制可见动作数量，其他句子只自然呼吸、眨眼。</li><li><strong>口型底线</strong>：对嘴唇、下颌、口周写的可观察限制，避免夸张大张嘴、嘴角横拉、鼓包。</li><li><strong>文字驱动 / 音频驱动</strong>：前者靠写进提示词的台词来配音；后者把事先做好的音频上传，让口型跟着音频走。</li><li><strong>TTS</strong>：文字转语音。用声音合成或真人录音得到最终对白音轨。</li><li><strong>分层封面</strong>：文字位于背景之上、人物之下；从后到前是 原图 → 文字透明层 → 人物透明层。</li><li><strong>透明通道（alpha）</strong>：像素的透明度。去黑底、抠人物都靠它。</li><li><strong>alpha matting</strong>：抠图时细化头发、肩等半透明边缘的方法。</li><li><strong>A/B</strong>：同图同稿同模型，只改一个变量，比较前后是否改善。</li><li><strong>动作预算</strong>：按口播时长给可见动作数量设上限，防止模型逐句都动。</li><li><strong>3:4</strong>：竖版画幅比例，宽 ÷ 高 = 0.75。常见的严格 3:4 尺寸如 1368×1824；其他输出尺寸按实际需要定。</li><li><strong>首尾空间</strong>：头顶上方留白与肩下的上胸空间；3:4 裁剪时通常头顶留 10–20%、肩下留 10–20%。</li></ul>
 </section>
 
 <section class="reference" id="redaction">
@@ -1016,7 +726,7 @@ cropX = clamp(centerX - W / 2, 0, 图宽 - W)</code></pre>
 </tr>
 </tbody></table></div>
 <h3>内容与来源</h3>
-<ul><li>本包是从学习过程和通用方法<strong>改写</strong>的独立教材；没有复制内部原始文档、录音、截图或客户稿件。</li><li>提示词例子只使用抽象的“角色 A / 角色 B”和虚构短句。</li><li>电脑操作只依赖本文件夹；不引用私有 skill、私有账号或公司内部资源。</li><li>没有把作者、学员信息、公司名、客户名写进教材。</li></ul>
+<ul><li>本包是从学习过程和通用方法<strong>改写</strong>的独立教材；没有复制内部原始文档、录音、截图或客户稿件。</li><li>提示词例子只使用虚构短句。</li><li>电脑操作只依赖本文件夹；不引用私有 skill、私有账号或公司内部资源。</li><li>没有把作者、学员信息、公司名、客户名写进教材。</li></ul>
 <h3>检查方法</h3>
 <ul><li>全部 Markdown 源稿和生成的 index.html 按敏感词、昵称、机构名、内部项目名检查：0 命中。</li><li>检查绝对路径、外部 URL、手机号样式：0 命中；HTML 的 CSS/JS 全部内联，无外部资源。</li><li>检查 Markdown 相对链接：全部指向本包内存在的文件。</li><li>检查目录内容：8 个通用 Markdown 源稿、1 个 index.html、1 个 build_html.py；不含图片、音频、视频、压缩包或原始附件。</li></ul>
 <h3>对外声明</h3>

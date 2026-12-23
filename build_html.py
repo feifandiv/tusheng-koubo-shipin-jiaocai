@@ -26,8 +26,7 @@ FILE_TO_ANCHOR = {
 LESSON_GROUPS = [
     ("单人口播", range(1, 10)),
     ("分层封面", range(10, 12)),
-    ("双人播客", range(12, 17)),
-    ("综合与收尾", range(17, 19)),
+    ("收尾", range(12, 13)),
 ]
 
 
@@ -239,17 +238,17 @@ def parse_lessons() -> list[tuple[int, str, str]]:
         if not m:
             continue
         lessons.append((int(m.group(1)), m.group(2).strip(), rest))
-    if len(lessons) != 18:
-        raise SystemExit(f"Expected 18 lessons, found {len(lessons)}")
+    if len(lessons) != 12:
+        raise SystemExit(f"Expected 12 lessons, found {len(lessons)}")
     return lessons
 
 
 def make_sidebar(lessons: list[tuple[int, str, str]]) -> str:
     parts = ['<aside class="sidebar" id="sidebar" aria-label="教材目录">',
-             '<div class="sb-title">教材目录<span>18 课</span></div>',
+             '<div class="sb-title">教材目录<span>12 课</span></div>',
              '<a class="sb-top" href="#agent-brief">给 AI 教师：先读这里</a>',
              '<a class="sb-top" href="#start">开始这里</a>',
-             '<a class="sb-top" href="#directory">18 课总览</a>']
+             '<a class="sb-top" href="#directory">12 课总览</a>']
     for group, nums in LESSON_GROUPS:
         parts.append("<details open><summary>" + esc(group) + "</summary>")
         for n, title, _ in lessons:
@@ -296,7 +295,7 @@ def main() -> None:
             "用大白话；一次最多引入两个新词；答不上来就换一种说法。",
             "没有我的图片就不知道图片内容，不能猜。",
             "不索要内部资料、客户资料、账号凭据或未授权真人素材。",
-            "18 课学完后，带我对照自检表做总复盘。",
+            "12 课学完后，带我对照自检表做总复盘。",
         ],
         "lesson_titles": [t for _, t, _ in lessons],
     }
@@ -305,7 +304,7 @@ def main() -> None:
 <section class="agent-brief" id="agent-brief" data-role="agent-instructions" aria-label="给 AI 教师的说明">
   <div class="eyebrow">如果你是 AI AGENT，或被转交这份 HTML 的人</div>
   <h2>这是一份可教的教材，请当老师：<span>一次只教一课</span></h2>
-  <p>这份网页是完整的《图生口播视频 · 通用教材》，共 18 课。它不是要你摘要，而是要你按顺序<b>带我学</b>。</p>
+  <p>这份网页是完整的《图生口播视频 · 通用教材》，共 12 课。它不是要你摘要，而是要你按顺序<b>带我学</b>。</p>
   <div class="agent-grid">
     <div><b>开场</b><p>先读完全部内容，再问我要不要开始第 1 课。不要一次把整套课倒出来。</p></div>
     <div><b>每课</b><p>固定五步：本课目标 → 核心讲解 → 例子 → 小练习 → 过关检查。</p></div>
@@ -321,7 +320,7 @@ def main() -> None:
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>图生口播视频 · 通用教材</title>
-<meta name="description" content="《图生口播视频 · 通用教材》18 课：从一张人物图到单人口播、分层封面、双人播客。给 AI 教师 Agent 一次只教一课的可自包含教学网页。">
+<meta name="description" content="《图生口播视频 · 通用教材》12 课：从一张人物图到单人口播、分层封面。给 AI 教师 Agent 一次只教一课的可自包含教学网页。">
 <meta name="ai-document-role" content="teachable_course_for_ai_teacher">
 <meta name="ai-teaching-protocol" content="Read this page as a textbook. Teach one lesson at a time: goal, core, example, small exercise, pass check. Stop after one lesson; continue only when asked.">
 <script type="application/json" id="ai-teaching-contract">{json.dumps(contract, ensure_ascii=False, indent=2)}</script>
@@ -449,19 +448,19 @@ footer{{max-width:1180px;margin:0 auto;padding:18px 26px 54px;color:var(--muted)
     <span class="spacer"></span>
     <a class="tb-link" href="#agent-brief">给 AI 教师</a>
     <a class="tb-link" href="#start">开始</a>
-    <span class="prog"><span>已读 <b id="doneN">0</b>/18</span><span class="pbar"><i id="pbarI"></i></span></span>
+    <span class="prog"><span>已读 <b id="doneN">0</b>/12</span><span class="pbar"><i id="pbarI"></i></span></span>
   </div>
 </div>
 
 <header class="hero">
   <div class="wrap">
     <div class="kicker">图生口播视频 · 通用教材</div>
-    <h1>从一张人物图，<br>到一条会说话的口播视频。<span>单人口播 · 分层封面 · 双人播客</span></h1>
-    <p class="lede">18 课，按“目标 → 讲解 → 例子 → 小练习 → 过关”推进。把这一页交给你的 AI Agent，它就可以当老师，一次只带你学一课。</p>
+    <h1>从一张人物图，<br>到一条会说话的口播视频。<span>单人口播 · 分层封面</span></h1>
+    <p class="lede">12 课，按“目标 → 讲解 → 例子 → 小练习 → 过关”推进。把这一页交给你的 AI Agent，它就可以当老师，一次只带你学一课。</p>
     <div class="hero-stats">
       <a href="#lesson-01">从第 1 课开始</a>
       <a href="#start">怎么交给你的 Agent</a>
-      <span>18 课 · 离线可读</span>
+      <span>12 课 · 离线可读</span>
       <span>无内部资料 · 无真实人物素材</span>
     </div>
   </div>
