@@ -1,5 +1,8 @@
 # 图生口播视频 · 通用教材
 
+> 本课程已迁移：[图生口播视频 · 通用教材](https://feifandiv.github.io/courses/tusheng-koubo-shipin-jiaocai/)。本仓库仅保留旧链接跳转。
+
+
 > **直接看网页**：[index.html](index.html)（单文件、可离线、左侧固定目录，可只发这一个文件）。
 
 把整个文件夹交给自己的 AI Agent，先让它读 [00-开始这里](00-开始这里.md)。
